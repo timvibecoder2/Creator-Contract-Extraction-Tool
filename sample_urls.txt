@@ -1,0 +1,13 @@
+# Sample URLs for Creator Contact Extraction Tool
+# Lines starting with # are comments and will be ignored
+# Add one URL per line
+
+# YouTube Channels
+https://youtube.com/@mkbhd
+https://youtube.com/@LinusTechTips
+
+# Instagram Profiles
+https://instagram.com/mkbhd
+
+# X (Twitter) Profiles
+https://x.com/MKBHD
